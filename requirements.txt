@@ -3,8 +3,6 @@ numpy
 scikit-learn
 transformers
 torch
-torchvision
-torchaudio
 textblob
 beautifulsoup4
 requests
@@ -20,6 +18,5 @@ python-whois
 pandas
 numpy
 matplotlib
-seaborn
 wordcloud
 scikit-learn
